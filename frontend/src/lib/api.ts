@@ -8,7 +8,10 @@ export async function fetchHealth(): Promise<HealthInfo> {
   try {
     const ctrl = new AbortController();
     const t = setTimeout(() => ctrl.abort(), 2500);
-    const res = await fetch(`${API_URL}/api/health`, { signal: ctrl.signal });
+    const res = await fetch(`${API_URL}/api/health`, {
+      signal: ctrl.signal,
+      headers: { "Bypass-Tunnel-Reminder": "true" },
+    });
     clearTimeout(t);
     if (!res.ok) return { online: false };
     const data = await res.json();
@@ -62,7 +65,11 @@ export async function segmentImage(file: File, minAreaPct = 0.8): Promise<RawSeg
   const form = new FormData();
   form.append("file", file);
   form.append("min_area_pct", String(minAreaPct));
-  const res = await fetch(`${API_URL}/api/segment`, { method: "POST", body: form });
+  const res = await fetch(`${API_URL}/api/segment`, {
+    method: "POST",
+    body: form,
+    headers: { "Bypass-Tunnel-Reminder": "true" },
+  });
   if (!res.ok) {
     const err = await res.json().catch(() => ({}));
     throw new Error(err.detail || `Server error (${res.status})`);
