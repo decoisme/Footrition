@@ -2,13 +2,35 @@ import { metaFor } from "./foodData";
 import type { RawSegmentation } from "./analysis";
 import type { ClassMeta, HealthInfo, NutritionEntry, StageMap } from "./types";
 
-export const API_URL = process.env.NEXT_PUBLIC_API_URL || "http://localhost:8000";
+const DEFAULT_API_URL = process.env.NEXT_PUBLIC_API_URL || "http://127.0.0.1:8001";
+const STORAGE_KEY = "footrition_api_url";
+
+export function getApiUrl(): string {
+  if (typeof window !== "undefined") {
+    const param = new URLSearchParams(window.location.search).get("api");
+    if (param) {
+      const clean = param.replace(/\/+$/, "");
+      localStorage.setItem(STORAGE_KEY, clean);
+      return clean;
+    }
+    const saved = localStorage.getItem(STORAGE_KEY);
+    if (saved) return saved.replace(/\/+$/, "");
+  }
+  return DEFAULT_API_URL.replace(/\/+$/, "");
+}
+
+export function setApiUrl(url: string) {
+  if (typeof window === "undefined") return;
+  const clean = url.trim().replace(/\/+$/, "");
+  if (clean) localStorage.setItem(STORAGE_KEY, clean);
+  else localStorage.removeItem(STORAGE_KEY);
+}
 
 export async function fetchHealth(): Promise<HealthInfo> {
   try {
     const ctrl = new AbortController();
     const t = setTimeout(() => ctrl.abort(), 2500);
-    const res = await fetch(`${API_URL}/api/health`, {
+    const res = await fetch(`${getApiUrl()}/api/health`, {
       signal: ctrl.signal,
       headers: { "Bypass-Tunnel-Reminder": "true" },
     });
@@ -65,7 +87,7 @@ export async function segmentImage(file: File, minAreaPct = 0.8): Promise<RawSeg
   const form = new FormData();
   form.append("file", file);
   form.append("min_area_pct", String(minAreaPct));
-  const res = await fetch(`${API_URL}/api/segment`, {
+  const res = await fetch(`${getApiUrl()}/api/segment`, {
     method: "POST",
     body: form,
     headers: { "Bypass-Tunnel-Reminder": "true" },

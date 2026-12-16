@@ -37,6 +37,7 @@ export interface DashState {
   setRangeDays: (d: number) => void;
 
   health: HealthInfo;
+  refreshHealth: () => void;
   uploadFile: (f: File) => void;
   openFilePicker: () => void;
   exportData: (fmt: ExportFormat) => void;

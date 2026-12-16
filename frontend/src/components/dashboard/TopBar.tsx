@@ -1,7 +1,7 @@
 "use client";
 
 import { AnimatePresence, motion } from "framer-motion";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import {
   FoodSegLogoIcon,
   GpuPulseIcon,
@@ -10,6 +10,7 @@ import {
   UploadIcon,
 } from "@/components/icons";
 import { fmt } from "@/lib/analysis";
+import { getApiUrl, setApiUrl } from "@/lib/api";
 import { DIET_PRESETS } from "@/lib/foodData";
 import { useDash } from "./store";
 
@@ -23,12 +24,18 @@ export function TopBar() {
     rangeDays,
     setRangeDays,
     health,
+    refreshHealth,
     openFilePicker,
     setPaletteOpen,
     loading,
   } = useDash();
 
   const [popOpen, setPopOpen] = useState(false);
+  const [apiInput, setApiInput] = useState("");
+
+  useEffect(() => {
+    if (popOpen) setApiInput(getApiUrl());
+  }, [popOpen]);
 
   const totalLatency = a ? a.timing.preprocess + a.timing.inference + a.timing.postprocess : 0;
 
@@ -126,12 +133,30 @@ export function TopBar() {
                       </>
                     )}
                   </div>
-                  {!health.online && (
-                    <p className="mt-3 pt-2.5 border-t border-white/10 text-[10.5px] text-zinc-400 leading-relaxed">
-                      Backend FastAPI di <code className="num text-zinc-200">localhost:8000</code> tidak terjangkau.
-                      Dashboard berjalan dengan sampel simulasi lokal.
-                    </p>
-                  )}
+                  <div className="mt-3 pt-2.5 border-t border-white/10">
+                    <label className="block text-[10px] text-zinc-400 mb-1">URL Backend API</label>
+                    <form
+                      onSubmit={(e) => {
+                        e.preventDefault();
+                        setApiUrl(apiInput);
+                        refreshHealth();
+                      }}
+                      className="flex gap-1.5"
+                    >
+                      <input
+                        value={apiInput}
+                        onChange={(e) => setApiInput(e.target.value)}
+                        placeholder="http://127.0.0.1:8001"
+                        className="num flex-1 min-w-0 bg-[#09090B] border border-white/10 rounded-lg px-2 py-1 text-[10.5px] text-zinc-100 focus:outline-none focus:border-sky-400"
+                      />
+                      <button
+                        type="submit"
+                        className="px-2.5 py-1 rounded-lg bg-sky-500 hover:bg-sky-400 text-zinc-950 font-semibold text-[10.5px] shrink-0"
+                      >
+                        Simpan
+                      </button>
+                    </form>
+                  </div>
                 </motion.div>
               </>
             )}

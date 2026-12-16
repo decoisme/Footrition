@@ -62,6 +62,11 @@ export function Dashboard() {
   }, []);
 
   // Cek kesehatan backend FastAPI secara berkala
+  const refreshHealth = useCallback(async () => {
+    const h = await fetchHealth();
+    setHealth(h);
+  }, []);
+
   useEffect(() => {
     let mounted = true;
     const check = async () => {
@@ -271,6 +276,7 @@ export function Dashboard() {
       rangeDays,
       setRangeDays,
       health,
+      refreshHealth,
       uploadFile,
       openFilePicker,
       exportData,
@@ -296,6 +302,7 @@ export function Dashboard() {
       diet,
       rangeDays,
       health,
+      refreshHealth,
       uploadFile,
       openFilePicker,
       exportData,
