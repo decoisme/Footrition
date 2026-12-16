@@ -26,13 +26,18 @@ export function setApiUrl(url: string) {
   else localStorage.removeItem(STORAGE_KEY);
 }
 
+const TUNNEL_HEADERS = {
+  "Bypass-Tunnel-Reminder": "true",
+  "ngrok-skip-browser-warning": "true",
+};
+
 export async function fetchHealth(): Promise<HealthInfo> {
   try {
     const ctrl = new AbortController();
     const t = setTimeout(() => ctrl.abort(), 2500);
     const res = await fetch(`${getApiUrl()}/api/health`, {
       signal: ctrl.signal,
-      headers: { "Bypass-Tunnel-Reminder": "true" },
+      headers: TUNNEL_HEADERS,
     });
     clearTimeout(t);
     if (!res.ok) return { online: false };
@@ -90,7 +95,7 @@ export async function segmentImage(file: File, minAreaPct = 0.8): Promise<RawSeg
   const res = await fetch(`${getApiUrl()}/api/segment`, {
     method: "POST",
     body: form,
-    headers: { "Bypass-Tunnel-Reminder": "true" },
+    headers: TUNNEL_HEADERS,
   });
   if (!res.ok) {
     const err = await res.json().catch(() => ({}));
