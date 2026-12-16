@@ -1,0 +1,326 @@
+{
+  "egg": {
+    "display_name": "Telur (Egg, hard-boiled)",
+    "usda_fdc_id": 173424,
+    "density_g_per_cm3": 1.03,
+    "calories_per_100g": 155.0,
+    "protein_per_100g": 12.58,
+    "fat_per_100g": 10.61,
+    "carbs_per_100g": 1.12
+  },
+  "apple": {
+    "display_name": "Apel Segar (Apple)",
+    "usda_fdc_id": 171688,
+    "density_g_per_cm3": 0.82,
+    "calories_per_100g": 52.0,
+    "protein_per_100g": 0.26,
+    "fat_per_100g": 0.17,
+    "carbs_per_100g": 13.81
+  },
+  "avocado": {
+    "display_name": "Alpukat (Avocado)",
+    "usda_fdc_id": 171705,
+    "density_g_per_cm3": 0.95,
+    "calories_per_100g": 160.0,
+    "protein_per_100g": 2.00,
+    "fat_per_100g": 14.66,
+    "carbs_per_100g": 8.53
+  },
+  "banana": {
+    "display_name": "Pisang (Banana)",
+    "usda_fdc_id": 173944,
+    "density_g_per_cm3": 0.95,
+    "calories_per_100g": 89.0,
+    "protein_per_100g": 1.09,
+    "fat_per_100g": 0.33,
+    "carbs_per_100g": 22.84
+  },
+  "strawberry": {
+    "display_name": "Stroberi (Strawberry)",
+    "usda_fdc_id": 167762,
+    "density_g_per_cm3": 0.65,
+    "calories_per_100g": 32.0,
+    "protein_per_100g": 0.67,
+    "fat_per_100g": 0.30,
+    "carbs_per_100g": 7.68
+  },
+  "mango": {
+    "display_name": "Mangga (Mango)",
+    "usda_fdc_id": 169910,
+    "density_g_per_cm3": 0.95,
+    "calories_per_100g": 60.0,
+    "protein_per_100g": 0.82,
+    "fat_per_100g": 0.38,
+    "carbs_per_100g": 14.98
+  },
+  "orange": {
+    "display_name": "Jeruk (Orange)",
+    "usda_fdc_id": 169097,
+    "density_g_per_cm3": 0.90,
+    "calories_per_100g": 47.0,
+    "protein_per_100g": 0.94,
+    "fat_per_100g": 0.12,
+    "carbs_per_100g": 11.75
+  },
+  "watermelon": {
+    "display_name": "Semangka (Watermelon)",
+    "usda_fdc_id": 167765,
+    "density_g_per_cm3": 0.92,
+    "calories_per_100g": 30.0,
+    "protein_per_100g": 0.61,
+    "fat_per_100g": 0.15,
+    "carbs_per_100g": 7.55
+  },
+  "steak": {
+    "display_name": "Daging Merah / Steak (Beef Steak)",
+    "usda_fdc_id": 168634,
+    "density_g_per_cm3": 1.06,
+    "calories_per_100g": 183.0,
+    "protein_per_100g": 30.55,
+    "fat_per_100g": 5.79,
+    "carbs_per_100g": 0.0
+  },
+  "pork": {
+    "display_name": "Daging Babi Panggang (Pork Loin)",
+    "usda_fdc_id": 168250,
+    "density_g_per_cm3": 1.05,
+    "calories_per_100g": 143.0,
+    "protein_per_100g": 26.17,
+    "fat_per_100g": 3.51,
+    "carbs_per_100g": 0.0
+  },
+  "chicken_duck": {
+    "display_name": "Daging Putih / Ayam (Chicken Breast)",
+    "usda_fdc_id": 171477,
+    "density_g_per_cm3": 1.05,
+    "calories_per_100g": 165.0,
+    "protein_per_100g": 31.02,
+    "fat_per_100g": 3.57,
+    "carbs_per_100g": 0.0
+  },
+  "sausage": {
+    "display_name": "Sosis (Sausage)",
+    "usda_fdc_id": 174578,
+    "density_g_per_cm3": 1.01,
+    "calories_per_100g": 325.0,
+    "protein_per_100g": 18.53,
+    "fat_per_100g": 27.25,
+    "carbs_per_100g": 1.42
+  },
+  "fried_meat": {
+    "display_name": "Daging / Ayam Goreng (Fried Meat)",
+    "usda_fdc_id": 171476,
+    "density_g_per_cm3": 1.04,
+    "calories_per_100g": 222.0,
+    "protein_per_100g": 31.84,
+    "fat_per_100g": 8.87,
+    "carbs_per_100g": 1.64
+  },
+  "sauce": {
+    "display_name": "Saus (Sauce)",
+    "usda_fdc_id": 171192,
+    "density_g_per_cm3": 1.05,
+    "calories_per_100g": 50.0,
+    "protein_per_100g": 1.39,
+    "fat_per_100g": 1.61,
+    "carbs_per_100g": 7.43
+  },
+  "fish": {
+    "display_name": "Ikan (Salmon / Ikan Panggang)",
+    "usda_fdc_id": 175168,
+    "density_g_per_cm3": 1.04,
+    "calories_per_100g": 206.0,
+    "protein_per_100g": 22.10,
+    "fat_per_100g": 12.35,
+    "carbs_per_100g": 0.0
+  },
+  "shrimp": {
+    "display_name": "Udang Rebus (Shrimp)",
+    "usda_fdc_id": 175180,
+    "density_g_per_cm3": 1.02,
+    "calories_per_100g": 99.0,
+    "protein_per_100g": 23.98,
+    "fat_per_100g": 0.28,
+    "carbs_per_100g": 0.20
+  },
+  "soup": {
+    "display_name": "Sup (Soup)",
+    "usda_fdc_id": 172909,
+    "density_g_per_cm3": 1.01,
+    "calories_per_100g": 24.0,
+    "protein_per_100g": 1.16,
+    "fat_per_100g": 0.76,
+    "carbs_per_100g": 2.97
+  },
+  "bread": {
+    "display_name": "Roti Gandum (Whole-Wheat Bread)",
+    "usda_fdc_id": 172688,
+    "density_g_per_cm3": 0.30,
+    "calories_per_100g": 252.0,
+    "protein_per_100g": 12.45,
+    "fat_per_100g": 3.50,
+    "carbs_per_100g": 42.71
+  },
+  "corn": {
+    "display_name": "Jagung Rebus (Sweet Corn)",
+    "usda_fdc_id": 169999,
+    "density_g_per_cm3": 0.80,
+    "calories_per_100g": 96.0,
+    "protein_per_100g": 3.41,
+    "fat_per_100g": 1.50,
+    "carbs_per_100g": 20.98
+  },
+  "hamburg": {
+    "display_name": "Burger (Hamburger)",
+    "usda_fdc_id": 170693,
+    "density_g_per_cm3": 0.72,
+    "calories_per_100g": 297.0,
+    "protein_per_100g": 16.52,
+    "fat_per_100g": 12.01,
+    "carbs_per_100g": 31.50
+  },
+  "pizza": {
+    "display_name": "Pizza",
+    "usda_fdc_id": 170317,
+    "density_g_per_cm3": 0.75,
+    "calories_per_100g": 268.0,
+    "protein_per_100g": 10.36,
+    "fat_per_100g": 12.28,
+    "carbs_per_100g": 29.02
+  },
+  "pasta": {
+    "display_name": "Pasta Matang (Cooked Pasta)",
+    "usda_fdc_id": 169737,
+    "density_g_per_cm3": 0.82,
+    "calories_per_100g": 158.0,
+    "protein_per_100g": 5.80,
+    "fat_per_100g": 0.93,
+    "carbs_per_100g": 30.86
+  },
+  "noodles": {
+    "display_name": "Mi Matang (Cooked Noodles)",
+    "usda_fdc_id": 168919,
+    "density_g_per_cm3": 0.80,
+    "calories_per_100g": 138.0,
+    "protein_per_100g": 4.54,
+    "fat_per_100g": 2.07,
+    "carbs_per_100g": 25.16
+  },
+  "rice": {
+    "display_name": "Nasi Putih (Cooked White Rice)",
+    "usda_fdc_id": 168935,
+    "density_g_per_cm3": 0.85,
+    "calories_per_100g": 130.0,
+    "protein_per_100g": 2.69,
+    "fat_per_100g": 0.28,
+    "carbs_per_100g": 28.17
+  },
+  "tofu": {
+    "display_name": "Tahu Padat (Firm Tofu)",
+    "usda_fdc_id": 172475,
+    "density_g_per_cm3": 1.02,
+    "calories_per_100g": 144.0,
+    "protein_per_100g": 17.27,
+    "fat_per_100g": 8.72,
+    "carbs_per_100g": 2.78
+  },
+  "eggplant": {
+    "display_name": "Terong Matang (Eggplant)",
+    "usda_fdc_id": 169229,
+    "density_g_per_cm3": 0.70,
+    "calories_per_100g": 35.0,
+    "protein_per_100g": 0.83,
+    "fat_per_100g": 0.23,
+    "carbs_per_100g": 8.73
+  },
+  "potato": {
+    "display_name": "Kentang Rebus (Boiled Potato)",
+    "usda_fdc_id": 170440,
+    "density_g_per_cm3": 0.95,
+    "calories_per_100g": 86.0,
+    "protein_per_100g": 1.71,
+    "fat_per_100g": 0.10,
+    "carbs_per_100g": 20.01
+  },
+  "cauliflower": {
+    "display_name": "Kembang Kol (Cauliflower)",
+    "usda_fdc_id": 170397,
+    "density_g_per_cm3": 0.55,
+    "calories_per_100g": 23.0,
+    "protein_per_100g": 1.84,
+    "fat_per_100g": 0.45,
+    "carbs_per_100g": 4.11
+  },
+  "tomato": {
+    "display_name": "Tomat Segar (Tomato)",
+    "usda_fdc_id": 170457,
+    "density_g_per_cm3": 0.95,
+    "calories_per_100g": 18.0,
+    "protein_per_100g": 0.88,
+    "fat_per_100g": 0.20,
+    "carbs_per_100g": 3.89
+  },
+  "lettuce": {
+    "display_name": "Selada / Sayur Hijau (Lettuce)",
+    "usda_fdc_id": 169247,
+    "density_g_per_cm3": 0.35,
+    "calories_per_100g": 17.0,
+    "protein_per_100g": 1.23,
+    "fat_per_100g": 0.30,
+    "carbs_per_100g": 3.29
+  },
+  "cucumber": {
+    "display_name": "Timun Segar (Cucumber)",
+    "usda_fdc_id": 168409,
+    "density_g_per_cm3": 0.95,
+    "calories_per_100g": 15.0,
+    "protein_per_100g": 0.65,
+    "fat_per_100g": 0.11,
+    "carbs_per_100g": 3.63
+  },
+  "carrot": {
+    "display_name": "Wortel Matang (Carrot)",
+    "usda_fdc_id": 170394,
+    "density_g_per_cm3": 0.92,
+    "calories_per_100g": 35.0,
+    "protein_per_100g": 0.76,
+    "fat_per_100g": 0.18,
+    "carbs_per_100g": 8.22
+  },
+  "broccoli": {
+    "display_name": "Brokoli Matang (Broccoli)",
+    "usda_fdc_id": 169967,
+    "density_g_per_cm3": 0.55,
+    "calories_per_100g": 35.0,
+    "protein_per_100g": 2.38,
+    "fat_per_100g": 0.41,
+    "carbs_per_100g": 7.18
+  },
+  "cabbage": {
+    "display_name": "Kubis / Kol Matang (Cabbage)",
+    "usda_fdc_id": 169976,
+    "density_g_per_cm3": 0.55,
+    "calories_per_100g": 23.0,
+    "protein_per_100g": 1.27,
+    "fat_per_100g": 0.06,
+    "carbs_per_100g": 5.51
+  },
+  "pepper": {
+    "display_name": "Paprika Segar (Sweet Pepper)",
+    "usda_fdc_id": 170108,
+    "density_g_per_cm3": 0.60,
+    "calories_per_100g": 26.0,
+    "protein_per_100g": 0.99,
+    "fat_per_100g": 0.30,
+    "carbs_per_100g": 6.03
+  },
+  "mushroom": {
+    "display_name": "Jamur Matang (Mushrooms)",
+    "usda_fdc_id": 169252,
+    "density_g_per_cm3": 0.65,
+    "calories_per_100g": 28.0,
+    "protein_per_100g": 2.17,
+    "fat_per_100g": 0.47,
+    "carbs_per_100g": 5.29
+  }
+}

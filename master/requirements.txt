@@ -1,0 +1,9 @@
+ultralytics>=8.3.0
+transformers>=4.44.0
+torch>=2.1.0
+torchvision>=0.16.0
+opencv-python-headless>=4.9.0
+pillow>=10.0.0
+numpy>=1.26.0
+pandas>=2.1.0
+streamlit>=1.36.0
